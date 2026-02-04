@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "redebcfm": {
+      "commandName": "Project"
+    },
+    "test with file": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Users\\Reube\\source\\repos\\redebcfm\\redebcfm\\test.luau\r\n"
+    },
+    "test with obsfucated": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\Reube\\Downloads\\DanFFA.luau.txt\""
+    }
+  }
+}
